@@ -8,3 +8,9 @@ vue-router组件分离配置模板
 
 ps:
 因为去除了hash，取消了webpack缓存机制，所以浏览器中会有缓存问题出现
+
+
+事项:
+1. 只修改了单个页面-》替换单个页面组件
+2. 增加了页面-》需要替换app.js和manifest.js    [router.js打包在app.js里面][manifest.js存放了组件包的地址]
+3. 添加了新的非-dev的node_modules模块-》需要替换vendor.js     [因为vendor.js里放着node_modules的模块]
