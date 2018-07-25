@@ -13,4 +13,5 @@ ps:
 事项:
 1. 只修改了单个页面-》替换单个页面组件
 2. 增加了页面-》需要替换app.js和manifest.js    [router.js打包在app.js里面][manifest.js存放了组件包的地址]
-3. 添加了新的非-dev的node_modules模块-》需要替换vendor.js     [因为vendor.js里放着node_modules的模块]
+3. 添加了新的node_modules模块-》需要替换vendor.js     [因为vendor.js里放着node_modules的模块]
+4. 在异步组件中引入了新的 node_modules模块-》需要替换vendor-async.js     [因为vendor-async.js里放着异步 node_modules的模块]
